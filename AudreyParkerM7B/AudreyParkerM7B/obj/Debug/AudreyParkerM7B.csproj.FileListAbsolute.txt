@@ -1,0 +1,37 @@
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.exe.config
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.exe
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.pdb
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.AssemblyReference.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.Properties.Resources.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.GenerateResource.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.CoreCompileInputs.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.exe
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.pdb
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.FrmMain.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmColor.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmWriter.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmCalculate.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmStringy.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmRead.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmAbout.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmpayroll.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmClickMe.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.exe.config
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.exe
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\bin\Debug\AudreyParkerM7B.pdb
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.AssemblyReference.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.exe.config
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.FrmMain.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmAbout.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmCalculate.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmClickMe.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmColor.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmpayroll.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmStringy.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmWriter.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.Properties.Resources.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.frmRead.resources
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.GenerateResource.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.csproj.CoreCompileInputs.cache
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.exe
+C:\Users\parke\OneDrive\Documents\C Programming\C# Programming\Intro to C#\Module 7\AudreyParkerM7B\AudreyParkerM7B\obj\Debug\AudreyParkerM7B.pdb
